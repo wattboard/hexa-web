@@ -1,0 +1,255 @@
+{
+ "mariquita": {
+  "mm": 7,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "un grano de lenteja",
+   "en": "a lentil"
+  }
+ },
+ "hormiga": {
+  "mm": 5,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "un grano de arroz pequeño",
+   "en": "a small grain of rice"
+  }
+ },
+ "mariposa": {
+  "mm": 50,
+  "what": {
+   "es": "de ala a ala",
+   "en": "wingtip to wingtip"
+  },
+  "like": {
+   "es": "una galleta redonda",
+   "en": "a round cookie"
+  }
+ },
+ "abeja": {
+  "mm": 13,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "la uña de tu pulgar",
+   "en": "your thumbnail"
+  }
+ },
+ "libelula": {
+  "mm": 70,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "tu dedo corazón",
+   "en": "your middle finger"
+  }
+ },
+ "luciernaga": {
+  "mm": 12,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "un frijol",
+   "en": "a bean"
+  }
+ },
+ "escarabajo": {
+  "mm": 20,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "una aceituna",
+   "en": "an olive"
+  }
+ },
+ "saltamontes": {
+  "mm": 40,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "medio lápiz pequeño",
+   "en": "half a short pencil"
+  }
+ },
+ "chinche": {
+  "mm": 14,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "la uña de tu pulgar",
+   "en": "your thumbnail"
+  }
+ },
+ "mosca": {
+  "mm": 7,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "un grano de arroz",
+   "en": "a grain of rice"
+  }
+ },
+ "mosquito": {
+  "mm": 5,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "un grano de arroz pequeño",
+   "en": "a small grain of rice"
+  }
+ },
+ "morfo": {
+  "mm": 130,
+  "what": {
+   "es": "de ala a ala",
+   "en": "wingtip to wingtip"
+  },
+  "like": {
+   "es": "la mano abierta de un niño",
+   "en": "a child's open hand"
+  }
+ },
+ "escarabajo_hercules": {
+  "mm": 150,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "un lápiz casi entero",
+   "en": "almost a whole pencil"
+  }
+ },
+ "abeja_angelita": {
+  "mm": 4,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "un grano de arroz partido",
+   "en": "half a grain of rice"
+  }
+ },
+ "santateresa": {
+  "mm": 70,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "tu dedo corazón",
+   "en": "your middle finger"
+  }
+ },
+ "cocuyo": {
+  "mm": 30,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "una tapa de refresco",
+   "en": "a bottle cap"
+  }
+ },
+ "mariposa_88": {
+  "mm": 40,
+  "what": {
+   "es": "de ala a ala",
+   "en": "wingtip to wingtip"
+  },
+  "like": {
+   "es": "una tapa grande",
+   "en": "a large jar lid"
+  }
+ },
+ "bachaco": {
+  "mm": 10,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "un frijol",
+   "en": "a bean"
+  }
+ },
+ "palito": {
+  "mm": 100,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "la palma de tu mano a lo largo",
+   "en": "the length of your hand"
+  }
+ },
+ "arana": {
+  "mm": 10,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "un frijol",
+   "en": "a bean"
+  }
+ },
+ "milpies": {
+  "mm": 40,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "medio lápiz pequeño",
+   "en": "half a short pencil"
+  }
+ },
+ "cochinita": {
+  "mm": 12,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "un frijol",
+   "en": "a bean"
+  }
+ },
+ "comejen": {
+  "mm": 6,
+  "what": {
+   "es": "de largo",
+   "en": "long"
+  },
+  "like": {
+   "es": "un grano de arroz",
+   "en": "a grain of rice"
+  }
+ }
+}

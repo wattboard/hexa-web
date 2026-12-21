@@ -1,21 +1,26 @@
 {
  "_info": "Fuente única de novedades: la usan la pantalla «Novedades» de iOS y Android y las notas de TestFlight y Google Play (scripts/release_notes.py). En cada build con cambios para quien prueba: reescribir «news» con lo de ESE build, añadir a «features» lo que pase a ser parte fija de la app y subir «version» (la pantalla vuelve a salir una vez). Iconos: music, book, chat, map, camera, album, people, pictures, mouth, bravery, notebook, computer.",
- "version": 19,
+ "version": 20,
  "news": [
   {
-   "icon": "bravery",
-   "es": "Juegos y retos: 8 juegos nuevos que se abren al avanzar. Rincón del valor, ¿Mito o verdad?, Clave del detective, Inventa tu insecto, historias, huellas, la noche en el bosque y la red de la vida.",
-   "en": "Games and challenges: 8 new games that open as you go. Bravery corner, Myth or fact?, Detective's key, Invent your insect, stories, tracks, night in the forest and the web of life."
+   "icon": "pictures",
+   "es": "A tamaño real: en cada ficha del álbum ves lo que mide el insecto, y con «Comparar dos» los pones lado a lado.",
+   "en": "Life size: every album card shows how big the insect really is, and “Compare two” puts them side by side."
   },
   {
-   "icon": "mouth",
-   "es": "Termómetro de lo que siento: cuenta cómo te sientes con algunos bichos antes y después de conocerlos.",
-   "en": "Feelings thermometer: tell how you feel about some critters before and after getting to know them."
+   "icon": "people",
+   "es": "Mito o verdad por equipos: dos equipos se turnan con un solo dispositivo, ideal para toda la clase.",
+   "en": "Team Myth or fact: two teams take turns on one device, perfect for the whole class."
   },
   {
    "icon": "notebook",
-   "es": "Censo del patio en Misiones: anota los bichos que ves, sin atraparlos.",
-   "en": "Yard count in Missions: write down the critters you see, without catching them."
+   "es": "Fichas para imprimir de las misiones de campo y calendario del patio con lo que viste cada mes.",
+   "en": "Printable field mission sheets and a yard calendar of what you saw each month."
+  },
+  {
+   "icon": "album",
+   "es": "Widget «Insecto del día»: un insecto nuevo cada día en la pantalla de inicio.",
+   "en": "“Insect of the day” widget: a new insect every day on your home screen."
   }
  ],
  "features": [
@@ -98,6 +103,21 @@
    "icon": "album",
    "es": "Láminas de naturalistas antiguos (dominio público) en las fichas del álbum.",
    "en": "Plates by old naturalists (public domain) in the album cards."
+  },
+  {
+   "icon": "bravery",
+   "es": "Juegos y retos: 8 juegos nuevos que se abren al avanzar. Rincón del valor, ¿Mito o verdad?, Clave del detective, Inventa tu insecto, historias, huellas, la noche en el bosque y la red de la vida.",
+   "en": "Games and challenges: 8 new games that open as you go. Bravery corner, Myth or fact?, Detective's key, Invent your insect, stories, tracks, night in the forest and the web of life."
+  },
+  {
+   "icon": "mouth",
+   "es": "Termómetro de lo que siento: cuenta cómo te sientes con algunos bichos antes y después de conocerlos.",
+   "en": "Feelings thermometer: tell how you feel about some critters before and after getting to know them."
+  },
+  {
+   "icon": "notebook",
+   "es": "Censo del patio en Misiones: anota los bichos que ves, sin atraparlos.",
+   "en": "Yard count in Missions: write down the critters you see, without catching them."
   }
  ]
 }

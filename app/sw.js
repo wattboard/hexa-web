@@ -12,9 +12,10 @@ self.addEventListener("activate", (e) => {
 self.addEventListener("fetch", (e) => {
   const req = e.request;
   if (req.method !== "GET" || new URL(req.url).origin !== location.origin) return;
-  if (req.mode === "navigate") {
+  // Un PDF abierto en una pestaña también es una «navegación»: no debe acabar guardado como si fuera la página.
+  if (req.mode === "navigate" && !new URL(req.url).pathname.endsWith(".pdf")) {
     e.respondWith(caches.open(CACHE).then((cache) =>
-      fetch(req).then((res) => { if (res.ok) cache.put("./index.html", res.clone()); return res; })
+      fetch(req).then((res) => { if (res.ok && res.headers.get("content-type")?.includes("text/html")) cache.put("./index.html", res.clone()); return res; })
         .catch(async () => (await cache.match(req, { ignoreSearch: true })) || (await cache.match("./index.html")))));
     return;
   }
